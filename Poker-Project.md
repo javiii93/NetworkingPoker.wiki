@@ -1,6 +1,6 @@
 #BackLog
 - motivació
-Manca de tutoriales de juegos online de poker y economica.
+Manca de tutoriales de juegos online de poker. Conocimiento de normas y reglamento.
 
 - descripció del projecte
 Aplicación desarrollada con C# para jugar al póker online en Unity.
