@@ -11,7 +11,7 @@ Despues de logearse saltara la pantalla del lobby la cual nos dara acceso a empe
 permaneceremos en el lobby hasta que se conecten los suficientes usuarios para poder empezar una mano.
 Al tener todos los players necesarios entraremos en la mesa del numero de players correspondiente, se jugara la partida y Al finalizar las fichas de los jugadores se actualizaran dependiendo si han ganado fichas o perdido.
 Una vez terminada la partida se volvera a el lobby
-![image](https://https://i.imgur.com/4LAryGt.png)
+![image](https://i.imgur.com/4LAryGt.png)
 
 - specs no funcionals (entre d'altres: llenguatges utilitzats, frameworks, serveis de producció, etc.)
 C# para el juego junto con PUNv2
