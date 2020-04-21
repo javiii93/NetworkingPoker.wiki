@@ -17,7 +17,12 @@ Una vez terminada la partida se volvera a el lobby
 C# para el juego junto con PUNv2
 JavaScript para la API
 - wireframes (vistes)
-
+Login
+![image](https://imgur.com/qmtgRRK.png)
+Lobby
+![image](https://imgur.com/EREmc8e.png)
+Table
+![image](https://imgur.com/Bs8Uw5P.png)
 - specs funcionals = backlog - sprints (4)
 
 
