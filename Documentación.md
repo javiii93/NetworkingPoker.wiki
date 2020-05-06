@@ -1,6 +1,5 @@
 Documentación JLM AMS2
-#BackLog
-- motivació
+M# otivació
 Manca de tutoriales de juegos online de poker. Conocimiento de normas y reglamento.
 
 - descripció del projecte
@@ -15,7 +14,7 @@ Una vez terminada la partida se volvera a el lobby
 ![image](https://i.imgur.com/4LAryGt.png)
 
 - specs no funcionals (entre d'altres: llenguatges utilitzats, frameworks, serveis de producció, etc.)
-C# para el juego junto con PUNv2
+C# para el juego junto con PUNv2 (Photon es un frame de desarrollo de juegos multijugador en tiempo real que es rápido, ágil y flexible. Consta de un servidor y múltiples SDK de cliente para las principales plataformas.)
 JavaScript para la API
 - wireframes (vistes)
 Login
