@@ -33,9 +33,11 @@ Aqui muestro un diagrama de la manera de conexion de PUN:
 ![image](https://imgur.com/rHP3ZXO.png)
 
 Y la manera de conectarse los clientes entre si:
+
 ![image](https://imgur.com/W6U5idx.png)
 
-JavaScript para la API
+* JavaScript es un lenguaje de programación ligero e interpretado, orientado a objetos con funciones de primera clase. Aunque es más conocido como el lenguaje de scripting para páginas web, muchos entornos no relacionados con el navegador también lo usan, tales como node.js, Apache CouchDB y Adobe Acrobat. Es un lenguaje script multiparadigma, basado en prototipos, dinámico, soporta estilos estilos orientados a objetos, imperativos y declarativos.
+
 ## Wireframes (vistes)
 ### Login
 ![image](https://imgur.com/TVCJKgv.png)
