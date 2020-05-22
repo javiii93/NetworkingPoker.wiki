@@ -50,4 +50,4 @@ Y la manera de conectarse los clientes entre si:
 ![image](https://imgur.com/3efphV1.png)
 ![image](https://imgur.com/Bs8Uw5P.png)
 
-
+[Video](https://youtu.be/1jEVCe8Ik40)
